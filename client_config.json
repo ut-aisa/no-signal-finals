@@ -1,0 +1,15 @@
+{
+  "host": "10.166.219.231",
+  "port": 8765,
+  "name": "",
+  "fullscreen": true,
+  "font": "Consolas",
+  "font_size": 30,
+  "persian_font": "Vazir",
+  "rtl": "reshape",
+  "junk_code": true,
+  "cryptic": true,
+  "cryptic_style": "glitch",
+  "logo": "logo.png",
+  "logo_height": 44
+}
