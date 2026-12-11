@@ -1,3 +1,5 @@
+![NO SIGNAL finals](poster.jpg)
+
 # NO SIGNAL — Finals
 
 LAN game used for the final of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association of Farabi Campus, University of Tehran, at the Faculty of Engineering.
