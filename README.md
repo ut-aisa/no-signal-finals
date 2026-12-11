@@ -2,7 +2,7 @@
 
 # NO SIGNAL — Finals
 
-LAN game used for the final of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association of Farabi Campus, University of Tehran, at the Faculty of Engineering.
+LAN game used for the final of **NO SIGNAL**, a contest held by the Artificial Intelligence Scientific Association, College of Farabi, University of Tehran, at the Faculty of Engineering.
 
 After the preliminary round, the top eight teams played head to head, two at a time, until one champion remained. In each turn a word is dealt out, teammates pass the meaning across, and the player at the keyboard types it and presses Enter. The first correct entry takes the point. The higher score when time runs out wins the match. The final was on Wednesday, 17 Azar 1405, from 12:30 to 14:00, on the upper floor of the Faculty of Engineering.
 
